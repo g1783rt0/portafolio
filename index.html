@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSS | Gilberto Serrato Salcedo — Desarrollador Python & Full Stack Web</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link
+        href="https://googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+
+    <!-- Lluvia Matrix en toda la pantalla -->
+    <canvas id="matrix-bg"></canvas>
+
+    <!-- (Aquí sigue tu <header> y todo el resto normal...) -->
+
+    <header>
+        <div class="container nav-content">
+            <a href="#" class="logo">&lt;<span>GSS</span> /&gt;</a>
+            <nav>
+                <ul>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#certificados">Certificados</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-flex">
+            <div class="hero-text">
+                <div class="hero-tag">📍 Buenos Aires / Pinamar, Argentina • Desarrollador Python & Full Stack Web</div>
+                <h1>Gilberto<br><span>Serrato Salcedo</span></h1>
+                <p class="hero-subtitle">
+                    Desarrollador Web con base sólida en <strong>Python, Flask, SQLite, JavaScript, Node.js y Diseño
+                        UX/UI</strong>. Transformo procesos operativos reales en aplicaciones web claras, seguras y
+                    eficientes.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-outline">GitHub</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-outline">LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="perfil/perfil.jpg" alt="Gilberto Serrato Salcedo">
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="sobre-mi">
+        <div class="container">
+            <h2 class="section-title">Sobre mí & Stack Técnico</h2>
+            <div class="about-grid">
+                <div class="card">
+                    <p>Soy <strong>Gilberto Serrato Salcedo</strong> (<strong>GSS</strong>), desarrollador con formación
+                        en <strong>Front-End & UX/UI</strong> y <strong>Back-End con Python y Node.js</strong>.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-subtitle">Tecnologías y Herramientas</h3>
+                    <div class="skills-list">
+                        <span class="skill-badge">🐍 Python 3</span>
+                        <span class="skill-badge">🌶️ Flask</span>
+                        <span class="skill-badge">🗄️ SQLite / SQL</span>
+                        <span class="skill-badge">🟨 JavaScript</span>
+                        <span class="skill-badge">🟢 Node.js</span>
+                        <span class="skill-badge">🌐 HTML5 & CSS3</span>
+                        <span class="skill-badge">� Figma</span>
+                        <span class="skill-badge">🎨 UX/UI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos">
+        <div class="container">
+            <h2 class="section-title">Proyectos Desarrollados</h2>
+            <div class="projects-grid">
+                <!-- PROYECTO 1: GSSISTEMA -->
+                <article class="project-card">
+                    <span class="project-badge">PYTHON • FLASK • SQLITE</span>
+                    <h3>📦 Gssistema — Gestión de Inventario</h3>
+                    <p>Sistema web integral para administrar inventarios en tiempo real, control de usuarios, búsqueda
+                        por categorías y auditoría completa de movimientos.</p>
+                    <div class="project-links">
+                        <a href="https://pythonanywhere.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary">Ver App en Vivo</a>
+                        <a href="https://github.com/g1783rt0/gssistema" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline">Código GitHub</a>
+                    </div>
+                </article>
+
+                <!-- PROYECTO 2: MARÍA BONITA E-COMMERCE -->
+                <article class="project-card">
+                    <span class="project-badge">HTML5 • CSS3 • JAVASCRIPT</span>
+                    <h3>👗 María Bonita — Tienda Online</h3>
+                    <p>Catálogo web interactivo de indumentaria femenina con secciones por categoría, galería dual de
+                        productos y diseño adaptable (Codo a Codo — Comisión 24254).</p>
+                    <div class="project-links">
+                        <a href="https://litolitolito.github.io/ventaRopaOnLine/nueva_coleccion.html" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-primary">Ver Tienda en Vivo</a>
+                        <a href="https://github.com/LitoLitoLito/ventaRopaOnLine/blob/main/index.html" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline">Código GitHub</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- CARRUSEL DE CERTIFICADOS -->
+    <section id="certificados">
+        <div class="container">
+            <h2 class="section-title">Certificaciones Oficiales</h2>
+            <p class="section-desc">Desliza horizontalmente y coloca el cursor sobre <strong>Ver Diploma</strong> para
+                previsualizar el certificado en pantalla.</p>
+
+            <div class="certs-carousel">
+                <!-- 1 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Jul 2025 • Talento Tech (GCBA)</span>
+                    <h3>Diseño UI (80 horas reloj)</h3>
+                    <p>Ministerio de Educación GCBA & Agencia de Habilidades para el Futuro.</p>
+                    <div class="cert-actions">
+                        <a href="certificados/diseno-ui-ba-aprende.png" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/diseno-ui-ba-aprende.png" alt="Diseño UI BA Aprende">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2 -->
+                <article class="cert-card">
+                    <span class="cert-tag">2025 • BA Ciudad Bilingüe</span>
+                    <h3>English Discoveries — Level Elementary</h3>
+                    <p>Certificate of Placement emitido por Edusoft (subsidiaria de ETS).</p>
+                    <div class="cert-actions">
+                        <a href="certificados/english-e-ets-elementary-ba-aprende.jpeg" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/english-e-ets-elementary-ba-aprende.jpeg" alt="English Discoveries">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Dic 2024 • Talento Tech (GCBA)</span>
+                    <h3>Fundamentos del Diseño UX UI</h3>
+                    <p>Ministerio de Educación GCBA & Agencia de Habilidades para el Futuro.</p>
+                    <div class="cert-actions">
+                        <a href="certificados/fundamentos-ux-ui-ba-aprende.png" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/fundamentos-ux-ui-ba-aprende.png" alt="Fundamentos UX UI">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Dic 2024 • Fundación Carlos Slim</span>
+                    <h3>Diseñador de Experiencia de Usuario (UX)</h3>
+                    <p>51 horas acreditadas al 100% de avance (Folio 621DC924).</p>
+                    <div class="cert-actions">
+                        <a href="certificados/disenador-ux-f-carlos-slim.jpeg" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/disenador-ux-f-carlos-slim.jpeg" alt="Diseñador UX Carlos Slim">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Nov 2024 • Globant & Desafío Latam</span>
+                    <h3>Diseño + IA: UX/UI Todo Terreno</h3>
+                    <p>Ecosistema Tech — Inteligencia Artificial aplicada al diseño de interfaces.</p>
+                    <div class="cert-actions">
+                        <a href="certificados/diseno+ia-ux-ui.jpeg" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/diseno+ia-ux-ui.jpeg" alt="Diseño + IA">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6 -->
+                <article class="cert-card">
+                    <span class="cert-tag">2024 • Codo a Codo 4.0 (GCBA)</span>
+                    <h3>Back-End Desarrollo Web (JS / Node.js)</h3>
+                    <p>104 horas reloj en desarrollo servidor y lógica de aplicaciones web.</p>
+                    <div class="cert-actions">
+                        <a href="certificados/cdc4-0-backend-dw-js-njs.png" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/cdc4-0-backend-dw-js-njs.png" alt="Codo a Codo Back End Node.js">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Oct 2023 • San Juan TEC</span>
+                    <h3>Desarrollo Web (Talento Tec)</h3>
+                    <p>Curso teórico-práctico de 3 meses en construcción de sitios web.</p>
+                    <div class="cert-actions">
+                        <a href="certificados/desarrollo-web-san-juan.jpeg" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/desarrollo-web-san-juan.jpeg" alt="Desarrollo Web San Juan TEC">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Abr 2023 • Fundación Carlos Slim</span>
+                    <h3>Desarrollador Front-End (96 horas)</h3>
+                    <p>Aprobado con 100% de avance y calificación 8.88 (Folio DC0CA38E).</p>
+                    <div class="cert-actions">
+                        <a href="certificados/desarrollor-front-end-f-carlos-slim.jpeg" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/desarrollor-front-end-f-carlos-slim.jpeg"
+                                alt="Desarrollador Front-End Carlos Slim">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Abr 2023 • Fundación Carlos Slim</span>
+                    <h3>Instalador de Fibra Óptica (35 horas)</h3>
+                    <p>Infraestructura física de redes y telecomunicaciones (Folio D48E0DC5).</p>
+                    <div class="cert-actions">
+                        <a href="certificados/instalador-fibra-optica-f-carlos-slim.jpeg" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/instalador-fibra-optica-f-carlos-slim.jpeg"
+                                alt="Instalador Fibra Óptica">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Mar 2023 • EducaciónIT</span>
+                    <h3>Introducción a la Programación</h3>
+                    <p>Fundamentos de algoritmos, estructuras de control y lógica computacional.</p>
+                    <div class="cert-actions">
+                        <a href="certificados/intro-programacion-it.jpeg" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/intro-programacion-it.jpeg" alt="Introducción a la Programación">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 11 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Sep 2022 • Google Actívate</span>
+                    <h3>Introducción al Desarrollo Web II (40 h)</h3>
+                    <p>Certificación por Google EMEA & Universidad de Alicante (ID: WY5 WLF NED).</p>
+                    <div class="cert-actions">
+                        <a href="certificados/ii-desarrollo-web-google-activate.jpeg" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/ii-desarrollo-web-google-activate.jpeg"
+                                alt="Google Actívate Desarrollo Web II">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 12 -->
+                <article class="cert-card">
+                    <span class="cert-tag">Jul 2022 • Google Actívate</span>
+                    <h3>Introducción al Desarrollo Web I (40 h)</h3>
+                    <p>Certificación por Google EMEA & Universidad de Alicante (ID: 2RT EZ3 7BV).</p>
+                    <div class="cert-actions">
+                        <a href="certificados/i-desarrollo-web-google-activate.jpeg" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-sm btn-preview">📄 Ver Diploma</a>
+                        <div class="cert-floating-preview">
+                            <img src="certificados/i-desarrollo-web-google-activate.jpeg"
+                                alt="Google Actívate Desarrollo Web I">
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    </section>
+
+    <section id="contacto" class="no-border">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-grid">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-box">
+                    💼 LinkedIn
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-box">
+                    💻 GitHub
+                </a>
+                <a href="mailto:tu_correo@https://gmail.com" class="contact-box">
+                    ✉️ Enviar Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <strong>GSS — Gilberto Serrato Salcedo</strong>. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Justo antes de </body> -->
+<script>
+    const canvas = document.getElementById('matrix-bg');
+    const ctx = canvas.getContext('2d');
+    const hero = document.querySelector('.hero');
+
+    function ajustarCanvas() {
+        canvas.width = hero.offsetWidth;
+        canvas.height = hero.offsetHeight;
+    }
+    ajustarCanvas();
+    window.addEventListener('resize', ajustarCanvas);
+
+    const caracteres = 'GSS><gss';
+    const tamanoFuente = 14;
+    let columnas = Math.floor(canvas.width / tamanoFuente);
+    let gotas = Array(columnas).fill(1);
+
+    function dibujarMatrix() {
+        ctx.fillStyle = 'rgba(11, 17, 32, 0.08)';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        ctx.fillStyle = '#38bdf8';
+        ctx.font = tamanoFuente + 'px monospace';
+
+        for (let i = 0; i < gotas.length; i++) {
+            const texto = caracteres.charAt(Math.floor(Math.random() * caracteres.length));
+            ctx.fillText(texto, i * tamanoFuente, gotas[i] * tamanoFuente);
+
+            if (gotas[i] * tamanoFuente > canvas.height && Math.random() > 0.975) {
+                gotas[i] = 0;
+            }
+            gotas[i]++;
+        }
+    }
+    setInterval(dibujarMatrix, 50);
+</script>
+</body>
+
+</html>
