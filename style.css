@@ -352,6 +352,7 @@ section.no-border {
 ========================================= */
 
 
+
 /* =========================================
    8. CONTACTO Y FOOTER
 ========================================= */
@@ -519,13 +520,17 @@ footer strong {
     transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
 }
 
+
 .cert-floating-preview img {
     display: block;
-    max-width: 82vw;
-    max-height: 78vh;
+    width: auto;
+    height: auto;
+    max-width: min(560px, 85vw);
+    max-height: 65vh;
     border-radius: 8px;
     object-fit: contain;
 }
+
 
 /* Al pasar el cursor sobre el botón, aparece la imagen centrada */
 .btn-preview:hover + .cert-floating-preview {
@@ -549,9 +554,9 @@ footer strong {
     pointer-events: none;
 }
 
+/* Sacamos .cert-card de acá para que no encierre el position: fixed */
 .card,
 .project-card,
-.cert-card,
 .contact-box {
     background-color: rgba(19, 28, 49, 0.85);
     backdrop-filter: blur(6px);
