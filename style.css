@@ -578,3 +578,93 @@ footer {
     position: relative;
     z-index: 1;
 }
+
+
+/* === ESTILOS RESPONSIVOS PARA HEADER Y HERO (MÓVIL) === */
+@media (max-width: 768px) {
+
+  /* 1. HEADER EN DOS FILAS ORDENADAS (SIN CORTES) */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .nav-content {
+    height: auto;
+    flex-direction: column;
+    padding: 12px 0;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 1.25rem;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav ul {
+    width: 100%;
+    justify-content: space-around;
+    gap: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  nav a {
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+
+  /* 2. HERO EN UNA SOLA COLUMNA CENTRADA */
+  .hero {
+    padding: 40px 0 48px;
+  }
+
+  .hero-flex {
+    flex-direction: column-reverse; /* Foto arriba, texto abajo */
+    text-align: center;
+    gap: 24px;
+  }
+
+  /* Foto de perfil proporcionada */
+  .hero-image img {
+    width: 165px;
+    height: 165px;
+  }
+
+  /* Píldora de ubicación compacta */
+  .hero-tag {
+    font-size: 0.78rem;
+    line-height: 1.45;
+    padding: 6px 14px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+  }
+
+  /* Título y descripción a ancho completo */
+  .hero h1 {
+    font-size: 2.15rem;
+    margin-bottom: 12px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.96rem;
+    margin: 0 auto 24px;
+  }
+
+  /* Botones apilados y cómodos para tocar */
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 18px;
+  }
+}
